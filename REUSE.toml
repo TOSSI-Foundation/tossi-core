@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: 2026 TOSSI Foundation
+# SPDX-License-Identifier: Apache-2.0
+
+version = 1
+
+# Repository files that cannot carry a comment header: the submodule list, the Go workspace files, the ignore list
+# and the NOTICE file.
+[[annotations]]
+path = [
+    ".gitignore",
+    ".gitmodules",
+    "go.work",
+    "go.work.sum",
+    "NOTICE",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TOSSI Foundation"
+SPDX-License-Identifier = "Apache-2.0"
